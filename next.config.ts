@@ -8,6 +8,12 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
+  // Allow dev origins for Replit proxy
+  allowedDevOrigins: [
+    '41276f62-acd6-441f-9efc-068c2dbd6ff7-00-1cw36k288gpjx.riker.replit.dev',
+    '*.replit.dev',
+    '*.repl.co'
+  ],
   // Allow all hosts for Replit proxy
   async headers() {
     return [
